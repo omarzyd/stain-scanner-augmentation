@@ -1,0 +1,20 @@
+# Versions used for the notebooks in this folder (CPU). The training runs used the Kaggle GPU image with the same
+# three pinned NIC/augmentation libraries (ribs 0.12.2, mealpy 3.0.2, kornia 0.9.2).
+torch>=2.4
+torchvision>=0.19
+ribs==0.12.2
+mealpy==3.0.2
+kornia==0.9.2
+wilds==2.0.1
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+h5py
+nbformat
+jupyter
+# Only for running code/xai.py again (the notebooks do not need them); xai.py --fetch also needs
+# the kaggle and requests packages and a Kaggle account.
+captum
+scikit-image

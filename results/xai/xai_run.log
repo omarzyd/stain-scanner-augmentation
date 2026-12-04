@@ -1,0 +1,13 @@
+erm-s10: acc 0.742  centre(gc6, tumour) 0.143  probe hosp 0.429  (388 s)
+targeted-s10: acc 0.922  centre(gc6, tumour) 0.106  probe hosp 0.400  (330 s)
+random13-s10: acc 0.954  centre(gc6, tumour) 0.135  probe hosp 0.390  (437 s)
+cmamae-s10: acc 0.959  centre(gc6, tumour) 0.124  probe hosp 0.369  (355 s)
+erm-s11: acc 0.687  centre(gc6, tumour) 0.108  probe hosp 0.496  (353 s)
+targeted-s11: acc 0.924  centre(gc6, tumour) 0.109  probe hosp 0.388  (558 s)
+random13-s11: acc 0.963  centre(gc6, tumour) 0.116  probe hosp 0.388  (494 s)
+cmamae-s11: acc 0.957  centre(gc6, tumour) 0.101  probe hosp 0.434  (564 s)
+erm-s12: acc 0.662  centre(gc6, tumour) 0.094  probe hosp 0.479  (497 s)
+targeted-s12: acc 0.921  centre(gc6, tumour) 0.109  probe hosp 0.433  (514 s)
+random13-s12: acc 0.952  centre(gc6, tumour) 0.132  probe hosp 0.292  (314 s)
+cmamae-s12: acc 0.953  centre(gc6, tumour) 0.134  probe hosp 0.356  (410 s)
+XAI_DONE 87.0 min

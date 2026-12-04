@@ -1,0 +1,13 @@
+genes erm-s10: identity flips 0.038  mean gene flips 0.234  (215 s)
+genes targeted-s10: identity flips 0.012  mean gene flips 0.043  (226 s)
+genes random13-s10: identity flips 0.016  mean gene flips 0.019  (185 s)
+genes cmamae-s10: identity flips 0.006  mean gene flips 0.016  (186 s)
+genes erm-s11: identity flips 0.038  mean gene flips 0.218  (205 s)
+genes targeted-s11: identity flips 0.010  mean gene flips 0.043  (181 s)
+genes random13-s11: identity flips 0.010  mean gene flips 0.018  (233 s)
+genes cmamae-s11: identity flips 0.006  mean gene flips 0.018  (230 s)
+genes erm-s12: identity flips 0.056  mean gene flips 0.235  (191 s)
+genes targeted-s12: identity flips 0.008  mean gene flips 0.037  (210 s)
+genes random13-s12: identity flips 0.008  mean gene flips 0.016  (177 s)
+genes cmamae-s12: identity flips 0.000  mean gene flips 0.019  (228 s)
+GENES_DONE
