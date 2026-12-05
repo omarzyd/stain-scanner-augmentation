@@ -1,4 +1,4 @@
-# Physically Constrained Stain and Scanner Augmentation for Domain Generalisation in Computational Pathology: Nature-Inspired Search versus Uniform Sampling
+# Beyond Search: How Physically Grounded Stain and Scanner Augmentation Closes the Hospital Gap in Computational Pathology
 
 Code, notebooks and run records for the paper of the same title by Omar Zayed, Ahmed Moatasem and Rana Abdelfattah (School of Computational Science and Artificial Intelligence, Zewail City of Science, Technology and Innovation). The paper and its supplement will be added here once it is submitted.
 
